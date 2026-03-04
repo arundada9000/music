@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Classical Music for Beginners",
+        "description": "An introduction to classical music, focusing on the basics of theory, history, and performance techniques. Perfect for beginners looking to understand the foundations of classical music."
+    },
+    {
+        "title": "Jazz Improvisation Workshop",
+        "description": "A hands-on workshop designed for intermediate musicians who want to explore the world of jazz improvisation. Learn to express yourself through solos and group performances."
+    },
+    {
+        "title": "Guitar Mastery Course",
+        "description": "From strumming basics to advanced techniques, this course will take you through every step of becoming a proficient guitar player. Explore different styles like rock, blues, and acoustic."
+    },
+    {
+        "title": "Music Production for Aspiring Producers",
+        "description": "Learn how to create, mix, and master your own music. This course covers everything from DAWs (Digital Audio Workstations) to sound design, helping you create professional tracks from home."
+    },
+    {
+        "title": "Vocal Training and Technique",
+        "description": "Whether you're a beginner or an experienced singer, this course focuses on improving vocal technique, breath control, pitch, and range, while also building confidence in performing."
+    }
+]

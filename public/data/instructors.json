@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "John Doe",
+        "designation": "Music Production Expert",
+        "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Jane Smith",
+        "designation": "Songwriting Specialist",
+        "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Mark Brown",
+        "designation": "Audio Engineer & Mixing Master",
+        "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Emily Davis",
+        "designation": "Music Business Coach",
+        "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Michael Johnson",
+        "designation": "Sound Design Guru",
+        "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Olivia White",
+        "designation": "Live Performance & DJ Specialist",
+        "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    }
+]

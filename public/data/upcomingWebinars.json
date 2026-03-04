@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Music Production 101",
+        "description": "A beginner's guide to music production, covering essential tools and techniques for creating your first track.",
+        "link": "https://musicproduction101.com"
+    },
+    {
+        "title": "Mastering Music with Ableton Live",
+        "description": "A deep dive into Ableton Live, focusing on advanced techniques for sound design, mixing, and live performance.",
+        "link": "https://abletonmasterclass.com"
+    },
+    {
+        "title": "The Business of Music",
+        "description": "An insightful webinar on how to navigate the music industry, focusing on contracts, royalties, and music marketing.",
+        "link": "https://businessofmusicwebinar.com"
+    },
+    {
+        "title": "Songwriting & Composition",
+        "description": "A session dedicated to songwriting tips, exploring creative techniques to structure, write, and produce songs.",
+        "link": "https://songwritingmasterclass.com"
+    },
+    {
+        "title": "Music Mixing & Audio Engineering",
+        "description": "Learn advanced mixing techniques from professional engineers, including EQ, compression, and mastering workflows.",
+        "link": "https://mixingmasterclass.com"
+    },
+    {
+        "title": "The Future of Music Production",
+        "description": "A forward-thinking webinar discussing emerging technologies in music production, including AI tools and virtual instruments.",
+        "link": "https://futureofmusicproduction.com"
+    }
+]
