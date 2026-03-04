@@ -1,7 +1,13 @@
 "use client";
 import Link from "next/link";
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { HoverEffect } from "./ui/card-hover-effect";
+
+interface Webinar {
+  title: string;
+  description: string;
+  slug: string;
+}
 
 function UpcomingWebinars() {
   const [upcomingWebinars, setUpcomingWebinars] = useState([]);
@@ -35,7 +41,7 @@ function UpcomingWebinars() {
         </div>
         <div className="mt-10">
           <HoverEffect
-            items={upcomingWebinars.map((webinar) => ({
+            items={upcomingWebinars.map((webinar: Webinar) => ({
               title: webinar.title,
               description: webinar.description,
               link: "/",
