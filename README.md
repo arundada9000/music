@@ -20,6 +20,10 @@ Hi, I'm Arun Neupane, and I'm passionate about web development! You can learn mo
 - **Aceternity UI** - A modern UI component library.
 - **React** - JavaScript library for building user interfaces.
 
+## License
+
+This project is for educational and personal learning purposes only. Commercial use, public deployment, or any revenue-generating use requires explicit written permission from the author. See [LICENSE](LICENSE) for details.
+
 ## Setup & Installation
 
 Follow the steps below to get this project up and running on your local machine.
